@@ -1,0 +1,17 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+  </head>
+
+  <body>
+    <br class="container">
+      <h2>Welcome User 🎉</h2>
+
+      <h1 th:text="${session.user.username}"></h1>
+  </br>
+    <h2 th:text="${session.user.email}"></h2>
+      </div>
+    </div>
+  </body>
+</html>
